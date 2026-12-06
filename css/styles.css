@@ -49,6 +49,14 @@ h2 {
     color: var(--ink);
 }
 
+h3 {
+    margin: 0;
+    font-size: var(--fs-base);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+}
+
 p {
     color: var(--ink-2);
 }
@@ -121,7 +129,7 @@ a[href^="http"]:focus-visible::after {
     display: flex;
     flex-wrap: wrap;
     gap: 6px 20px;
-    margin: 0 0 56px;
+    margin: 0 0 40px;
     padding: 0;
     font-size: var(--fs-md);
 }
@@ -288,6 +296,40 @@ textarea.contact-input {
     margin: 0 0 20px;
 }
 
+.project-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 1fr;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.project-square {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    border: 1px solid var(--line);
+}
+
+.project-square p {
+    margin: 0;
+    font-size: var(--fs-md);
+}
+
+.project-square a {
+    align-self: flex-start;
+    margin-top: auto;
+    padding-top: 4px;
+    font-size: var(--fs-md);
+}
+
+.stack {
+    font: 400 var(--fs-xs)/1 "DM Mono", ui-monospace, monospace;
+    color: var(--muted);
+    text-transform: lowercase;
+}
+
 @media (max-width: 520px) {
     main {
         padding: 56px 16px 48px;
@@ -325,10 +367,14 @@ textarea.contact-input {
     td.descr {
         grid-column: 1 / -1;
         order: 3;
-        font-size: 14px;
+        font-size: var(--fs-md);
     }
 
     td.status {
         align-self: center;
+    }
+
+    .project-row {
+        grid-template-columns: 1fr;
     }
 }
