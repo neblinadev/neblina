@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neblina - About</title>
+    <link rel="icon" href="../assets/neblina-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <main>
+        <header class="header">
+            <a href="../index.html">
+                <img src="../assets/neblina-logo.svg" alt="Neblina logo">
+                <h1>Neblina</h1>
+            </a>
+        </header>
+
+        <p class="lede">
+            Neblina is a fictional fintech company, and the umbrella for my projects.
+        </p>
+
+        <nav class="nav">
+            <a href="../pages/projects.html">Projects</a>
+            <a href="../pages/notes.html">Notes</a>
+            <a href="#">About</a>
+            <a href="https://www.github.com/ibarrajavi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+
+        <h2>About</h2>
+
+        <p>
+            It started with an invoice manager I built for my dad's business.
+            I was the one creating his invoices, so I thought, why not build 
+            something that makes them and keeps track of them too? I grouped 
+            my related projects under Neblina to tell one connected story and 
+            to document my journey.
+        </p>
+        
+        <p>
+            I'm Javier Ibarra. I work in software QA while pursuing a bachelor's 
+            degree in Computer Science. Working in QA, I spend my days finding 
+            the edge cases that break software. In finance, those edge cases cost 
+            real money, and that's what pulls me toward building fintech tools.
+        </p>
+
+        <p>
+            Lately I've been learning as much as I can, from my colleagues at work 
+            and from building these projects on my own.
+        </p>
+
+        <section class="contact">
+            <h2>Get in Touch</h2>
+            <p>Feel free to send me any questions or feedback.</p>
+
+            <form class="contact-form" action="https://api.staticforms.dev/submit" method="POST">
+                <input type="hidden" name="apiKey" value="sf_9948d832c2463c5784a2ca1b" />
+                <input type="hidden" name="redirectTo" value="http://127.0.0.1:3000/pages/thanks.html" />  <!--TODO - change value to domain-->
+                <input type="hidden" name="subject" value="Neblina Contact Submission" />
+
+                <label class="contact-field">
+                    <span>Name</span>
+                    <input type="text" name="name" class="contact-input" autocomplete="name" required />
+                </label>
+
+                <label class="contact-field">
+                    <span>Email</span>
+                    <input type="email" name="email" class="contact-input" autocomplete="email" required />
+                </label>
+
+                <label class="contact-field">
+                    <span>Message</span>
+                    <textarea name="message" class="contact-input" required></textarea>
+                </label>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <footer>
+            © 2026 Neblina · built by <a href="https://github.com/ibarrajavi" target="_blank" rel="noopener noreferrer">ibarrajavi</a>
+        </footer>
+    </main>
+</body>
+
+</html>
