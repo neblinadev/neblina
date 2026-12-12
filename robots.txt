@@ -1,0 +1,11 @@
+# Robots please be nice and catch all bugs.
+#          \ /
+#          oVo
+#      \___XXX___/
+#       __XXXXX__
+#      /__XXXXX__\
+#      /   XXX   \
+#           V
+
+User-agent: *
+Allow: /
