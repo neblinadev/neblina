@@ -13,6 +13,7 @@
     --fs-base: 16px; /* body */
     --fs-lg: 20px;   /* h2 */
     --fs-xl: 25px;   /* h1 */
+    --fs-xxl: 35px;
 }
 
 * {
@@ -355,6 +356,10 @@ textarea.contact-input {
 
 .note-entry a {
     flex: 1;
+}
+
+.not-found {
+    font-size: var(--fs-xxl);
 }
 
 
